@@ -1,4 +1,4 @@
-## I'm John Levitt 👋
+## I'm John Levitt
 
 ## About Me
 I'm an analytical and results-focused professional with experience in financial and operational analysis, data reporting, and dashboard development. I'm skilled in Excel, Power BI, R, and Python, and I enjoy turning complex data into actionable insights that support strategic decisions. My background includes forecasting, variance analysis, statistical methods, and data visualization across financial and operational functions. I'm committed to improving efficiency, optimizing processes, and driving measurable business results through analytical insight.
